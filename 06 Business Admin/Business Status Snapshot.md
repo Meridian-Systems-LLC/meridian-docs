@@ -4,13 +4,13 @@ note: Local quick-reference only. Canonical living status doc lives in the Claud
 ---
 
 # Business Status Snapshot
-*Last synced: August 22, 2026*
+*Last synced: August 31, 2026*
 
-**Done:** LLC, EIN, Operating Agreement, business bank account, website, Google Business Profile, 2 Udemy courses, OSHA 10 Construction, Obsidian vault (this one) stood up and restructured.
+**Done:** LLC, EIN, Operating Agreement, business bank account, website, Google Business Profile, 2 Udemy courses, OSHA 10 Construction, Obsidian vault (this one) stood up and restructured, business SIM card, ADI/Graybar trade accounts, government contracting accounts (SAM.gov/UEI), WorkMarket + Field Nation accounts.
 
 **Open hard gate:** GL Insurance / COI — nothing else blocks paid work.
 
-**Arriving Aug 24, 2026:** Block 1 practice kit + business SIM card. ADI/Graybar trade accounts and Google Voice business number wait until the SIM lands.
+**Status unconfirmed:** Google Voice business number (was gated on the SIM landing, same as the trade accounts above — SIM is confirmed done, but Austin didn't separately confirm this one, so not marked done here without asking).
 
 **Goal:** Billable copper AND fiber work within 1–3 months (stated Aug 22, 2026).
 - Copper path: GL/COI → practice board reps → Field Nation/WorkMarket → direct sales calls → first direct job by month 2–3.
